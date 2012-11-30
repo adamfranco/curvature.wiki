@@ -3,6 +3,8 @@ be found at [adamfranco.com/curvature/](http://www2.adamfranco.com/curvature/).
 
 A Basic KML file
 ----------------
+![Vermont min_curvature=300](http://www2.adamfranco.com/curvature/images/Bristol.c_300.jpg)
+
   A basic KML file generated with default options using the
   [vermont.osm](http://download.geofabrik.de/openstreetmap/north-america/us/vermont.osm.bz2) 
   file (after unzipping). 
@@ -32,12 +34,14 @@ of paved roads](http://www.nytimes.com/1996/06/24/us/in-slow-paced-vermont-the-d
   
 A basic KML file with `--min_curvature=1000`
 --------------------------------------------
+![Vermont min_curvature=1000](http://www2.adamfranco.com/curvature/images/Bristol.c_1000.jpg)
+
   A basic KML file generated with a minimum curvature of 1000 using the
   [vermont.osm](http://download.geofabrik.de/openstreetmap/north-america/us/vermont.osm.bz2) 
   file (after unzipping). 
   
   This file includes all ways in the input file that have a curvature value greater than 1000 
-  and are not marked as unpaved. As mentioned above, a curvature of 300 this means that these 
+  and are not marked as unpaved. As mentioned above, a curvature of 1000 this means that these 
   ways have at least 500 meters of tight curves with a radius of less than 30 meters, 1000 meters 
   of gentle curves with a radius less than 175 meters, or a combination thereof.
   
@@ -53,6 +57,8 @@ A basic KML file with `--min_curvature=1000`
 
 Multi-Colored KML files
 -----------------------
+![VT 17 multi-color](http://www2.adamfranco.com/curvature/images/VT%2017.multicolor.jpg)
+
   Multi-colored KML files generated with a minimum curvature of 300 and 1000 using the
   [vermont.osm](http://download.geofabrik.de/openstreetmap/north-america/us/vermont.osm.bz2) 
   file (after unzipping). 
@@ -70,14 +76,19 @@ Multi-Colored KML files
 
 San Francisco Bay area
 ----------------------
+![Bay Area min_curvature=1000](http://www2.adamfranco.com/curvature/images/california-bay-area.c_1000_B.jpg)
+
   A set of KML files of the roads in the San Francisco Bay area with a minimum curvature 
   of 1000 using the [california.osm](http://download.geofabrik.de/openstreetmap/north-america/us/california.osm.bz2) 
   file (after unzipping). 
   
   `./curvature.py -v --max_lat_bound 38.5 --min_lat_bound 36.5 --min_lon_bound -123.25 --max_lon_bound -121.0 --output_basename california-bay-area --min_curvature 1000 --add_kml colorize=1 california.osm`
-  
+
    [california-bay-area.1000.kml](http://www2.adamfranco.com/curvature/kml/north_america/us/california-bay-area.1000.kml) ([view in Google Maps](http://goo.gl/maps/uU1R9))  
    [california-bay-area.1000.multicolor.kml](http://www2.adamfranco.com/curvature/kml/north_america/us/california-bay-area.1000.multicolor.kml)
+
+![Bay Area min_curvature=1000](http://www2.adamfranco.com/curvature/images/california-bay-area.c_1000.jpg)
+![Mount Hamilton](http://www2.adamfranco.com/curvature/images/california-mt_hamilton.jpg)
    
    What a smorgasbord!
 
