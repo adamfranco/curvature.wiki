@@ -1,3 +1,8 @@
+* [Home](Home)
+* [Examples and Resources](Examples-and-Resources)
+* **Installation** (this page)
+* [Usage](Usage)
+
 This is a Python script, therefore you need a functional Python environment on your computer. See
 http://python.org/
 
