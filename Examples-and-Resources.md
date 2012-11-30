@@ -1,7 +1,9 @@
 Below are links to some example KML files generated with curvature.py. Additional files can
 be found at [adamfranco.com/curvature/](http://www2.adamfranco.com/curvature/).
 
-* A basic KML file generated with default options using the
+A Basic KML file
+----------------
+  A basic KML file generated with default options using the
   [vermont.osm](http://download.geofabrik.de/openstreetmap/north-america/us/vermont.osm.bz2) 
   file (after unzipping). 
   
@@ -28,7 +30,9 @@ of paved roads](http://www.nytimes.com/1996/06/24/us/in-slow-paced-vermont-the-d
   Head to [openstreetmap.org](http://www.openstreetmap.org/) and help tag roads with appropriate
   surfaces so that we can better filter our results.
   
-* A basic KML file generated with a minimum curvature of 1000 using the
+A basic KML file with `--min_curvature=1000`
+--------------------------------------------
+  A basic KML file generated with a minimum curvature of 1000 using the
   [vermont.osm](http://download.geofabrik.de/openstreetmap/north-america/us/vermont.osm.bz2) 
   file (after unzipping). 
   
@@ -47,7 +51,9 @@ of paved roads](http://www.nytimes.com/1996/06/24/us/in-slow-paced-vermont-the-d
   [vermont-bristol.c_1000.kml](http://www2.adamfranco.com/curvature/kml/north_america/us/vermont-bristol.c_1000.kml)
   ([View in Google Maps](http://goo.gl/maps/ZDh9u)) A nice [sub-set](http://www2.adamfranco.com/curvature/osm/vermont-bristol.osm) of this data.
 
-* Multi-colored KML files generated with a minimum curvature of 300 and 1000 using the
+Multi-Colored KML files
+-----------------------
+  Multi-colored KML files generated with a minimum curvature of 300 and 1000 using the
   [vermont.osm](http://download.geofabrik.de/openstreetmap/north-america/us/vermont.osm.bz2) 
   file (after unzipping). 
   
@@ -62,7 +68,9 @@ of paved roads](http://www.nytimes.com/1996/06/24/us/in-slow-paced-vermont-the-d
   [vermont-bristol.c_300.multicolor.kml](http://www2.adamfranco.com/curvature/kml/north_america/us/vermont-bristol.c_300.multicolor.kml)
   ([View in Google Maps](http://goo.gl/maps/ItFNg)) A nice [sub-set](http://www2.adamfranco.com/curvature/osm/vermont-bristol.osm) of this data.
 
-* A set of KML files of the roads in the San Francisco Bay area with a minimum curvature 
+San Francisco Bay area
+----------------------
+  A set of KML files of the roads in the San Francisco Bay area with a minimum curvature 
   of 1000 using the [california.osm](http://download.geofabrik.de/openstreetmap/north-america/us/california.osm.bz2) 
   file (after unzipping). 
   
