@@ -1,6 +1,6 @@
 ![Vermont Route 17](http://www2.adamfranco.com/curvature/images/Page_Mill_Rd.jpg)
 
-* **About** (this page)
+* **Home** (this page)
 * [Examples and Resources](Examples-and-Resources)
 * [Installation](Installation)
 * [Usage](Usage)
