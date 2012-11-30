@@ -79,8 +79,8 @@ Preprocessed KML files
 ======================
 While I encourage everyone to install curvature.py and generate maps that fit their own particular needs, I
 have generated many KML maps of places that interest me you can browse them at:  
-> [adamfranco.com/curvature/](http://www2.adamfranco.com/curvature/)  
-or load the following KML file with 'network-links' that download the individual files on-demand:
-> [adamfranco.com/curvature/kml/all.kml](http://www2.adamfranco.com/curvature/kml/all.kml)
+ [adamfranco.com/curvature/](http://www2.adamfranco.com/curvature/)  
+or load the following KML file with 'network-links' that download the individual files on-demand:  
+ [adamfranco.com/curvature/kml/all.kml](http://www2.adamfranco.com/curvature/kml/all.kml)
 
  
