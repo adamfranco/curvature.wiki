@@ -1,9 +1,9 @@
 ![Vermont Route 17](http://www2.adamfranco.com/curvature/images/Page_Mill_Rd.jpg)
 
 * **Home** (this page)
-* [Examples and Resources](Examples-and-Resources)
-* [Installation](Installation)
-* [Usage](Usage)
+* [Examples and Resources](/adamfranco/curvature/wiki/Examples-and-Resources)
+* [Installation](/adamfranco/curvature/wiki/Installation)
+* [Usage](/adamfranco/curvature/wiki/Usage)
 
 curvature.py
 ============
