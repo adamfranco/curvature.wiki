@@ -1,5 +1,3 @@
-Examples
-========
 Below are links to some example KML files generated with curvature.py. Additional files can
 be found at [adamfranco.com/curvature/](http://www2.adamfranco.com/curvature/).
 
@@ -18,9 +16,9 @@ be found at [adamfranco.com/curvature/](http://www2.adamfranco.com/curvature/).
   
   `./curvature.py -v vermont.osm`
   
-  [vermont.c_300.kml](http://www2.adamfranco.com/curvature/kml/vermont.c_300.kml)  
-  [vermont-bristol.c_300.kml](http://www2.adamfranco.com/curvature/kml/vermont-bristol.c_300.kml)
-  ([View in Google Maps](http://goo.gl/maps/gSAkq)) A nice [sub-set](http://www2.adamfranco.com/curvature/osm/vermont-bristol.osm) of this data.
+  [vermont.c_300.kml](http://www2.adamfranco.com/curvature/kml/north_america/us/vermont.c_300.kml)  
+  [vermont-bristol.c_300.kml](http://www2.adamfranco.com/curvature/kml/north_america/us/vermont-bristol.c_300.kml)
+  ([View in Google Maps](http://goo.gl/maps/T63Kv)) A nice [sub-set](http://www2.adamfranco.com/curvature/osm/vermont-bristol.osm) of this data.
   
   An additional note: Vermont has approximately [8,000 miles of dirt roads and only 6,000 miles
 of paved roads](http://www.nytimes.com/1996/06/24/us/in-slow-paced-vermont-the-dirt-road-reigns.html).
@@ -45,9 +43,9 @@ of paved roads](http://www.nytimes.com/1996/06/24/us/in-slow-paced-vermont-the-d
   
   `./curvature.py -v --min_curvature 1000 vermont.osm`
   
-  [vermont.c_1000.kml](http://www2.adamfranco.com/curvature/kml/vermont.c_1000.kml)  
-  [vermont-bristol.c_1000.kml](http://www2.adamfranco.com/curvature/kml/vermont-bristol.c_1000.kml)
-  ([View in Google Maps](http://goo.gl/maps/opkRU)) A nice [sub-set](http://www2.adamfranco.com/curvature/osm/vermont-bristol.osm) of this data.
+  [vermont.c_1000.kml](http://www2.adamfranco.com/curvature/kml/north_america/us/vermont.c_1000.kml)  
+  [vermont-bristol.c_1000.kml](http://www2.adamfranco.com/curvature/kml/north_america/us/vermont-bristol.c_1000.kml)
+  ([View in Google Maps](http://goo.gl/maps/ZDh9u)) A nice [sub-set](http://www2.adamfranco.com/curvature/osm/vermont-bristol.osm) of this data.
 
 * Multi-colored KML files generated with a minimum curvature of 300 and 1000 using the
   [vermont.osm](http://download.geofabrik.de/openstreetmap/north-america/us/vermont.osm.bz2) 
@@ -59,10 +57,10 @@ of paved roads](http://www.nytimes.com/1996/06/24/us/in-slow-paced-vermont-the-d
   
   `./curvature.py -v --colorize --add_kml min_curvature=1000 vermont.osm`
   
-  [vermont.c_300.multicolor.kml](http://www2.adamfranco.com/curvature/kml/vermont.c_300.multicolor.kml) 
-  [vermont.c_1000.multicolor.kml](http://www2.adamfranco.com/curvature/kml/vermont.c_1000.multicolor.kml)  
-  [vermont-bristol.c_300.multicolor.kml](http://www2.adamfranco.com/curvature/kml/vermont-bristol.c_300.multicolor.kml)
-  ([View in Google Maps](http://goo.gl/maps/zOYIs)) A nice [sub-set](http://www2.adamfranco.com/curvature/osm/vermont-bristol.osm) of this data.
+  [vermont.c_300.multicolor.kml](http://www2.adamfranco.com/curvature/kml/north_america/us/vermont.c_300.multicolor.kml) 
+  [vermont.c_1000.multicolor.kml](http://www2.adamfranco.com/curvature/kml/north_america/us/vermont.c_1000.multicolor.kml)  
+  [vermont-bristol.c_300.multicolor.kml](http://www2.adamfranco.com/curvature/kml/north_america/us/vermont-bristol.c_300.multicolor.kml)
+  ([View in Google Maps](http://goo.gl/maps/ItFNg)) A nice [sub-set](http://www2.adamfranco.com/curvature/osm/vermont-bristol.osm) of this data.
 
 * A set of KML files of the roads in the San Francisco Bay area with a minimum curvature 
   of 1000 using the [california.osm](http://download.geofabrik.de/openstreetmap/north-america/us/california.osm.bz2) 
@@ -70,8 +68,8 @@ of paved roads](http://www.nytimes.com/1996/06/24/us/in-slow-paced-vermont-the-d
   
   `./curvature.py -v --max_lat_bound 38.5 --min_lat_bound 36.5 --min_lon_bound -123.25 --max_lon_bound -121.0 --output_basename california-bay-area --min_curvature 1000 --add_kml colorize=1 california.osm`
   
-   [california-bay-area.1000.kml](http://www2.adamfranco.com/curvature/kml/california-bay-area.1000.kml) ([view in Google Maps](http://goo.gl/maps/q03Ty))  
-   [california-bay-area.1000.multicolor.kml](http://www2.adamfranco.com/curvature/kml/california-bay-area.1000.multicolor.kml)
+   [california-bay-area.1000.kml](http://www2.adamfranco.com/curvature/kml/north_america/us/california-bay-area.1000.kml) ([view in Google Maps](http://goo.gl/maps/uU1R9))  
+   [california-bay-area.1000.multicolor.kml](http://www2.adamfranco.com/curvature/kml/north_america/us/california-bay-area.1000.multicolor.kml)
    
    What a smorgasbord!
 
@@ -79,7 +77,7 @@ Preprocessed KML files
 ======================
 While I encourage everyone to install curvature.py and generate maps that fit their own particular needs, I
 have generated many KML maps of places that interest me you can browse them at:  
- [adamfranco.com/curvature/](http://www2.adamfranco.com/curvature/)  
+ [adamfranco.com/curvature/](http://www2.adamfranco.com/curvature/kml/)  
 or load the following KML file with 'network-links' that download the individual files on-demand:  
  [adamfranco.com/curvature/kml/all.kml](http://www2.adamfranco.com/curvature/kml/all.kml)
 
