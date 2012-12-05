@@ -36,6 +36,8 @@ of the whole line that corresponds proportionally to the distance (in meters) th
    in turns. The goal of this project however is to prefer tighter turns, so sharp
    corners are given an increased weight.
 
+![Vermont Route 17](http://www.adamfranco.com/files/2012/12/Curvature-Animation.gif)
+
 About & License
 ---------------
 Author: Adam Franco  
