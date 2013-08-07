@@ -8,7 +8,7 @@ be found at [adamfranco.com/curvature/](http://www2.adamfranco.com/curvature/).
 
 A Basic KML file
 ----------------
-![Vermont min_curvature=300](http://www2.adamfranco.com/curvature/images/Bristol.c_300.jpg)
+![Vermont min_curvature=300](http://www2.adamfranco.com/curvature/images/Bristol.c_300.jpg?1)
 
   A basic KML file generated with default options using the
   [vermont.osm](http://download.geofabrik.de/openstreetmap/north-america/us/vermont.osm.bz2) 
