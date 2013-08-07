@@ -39,7 +39,7 @@ of paved roads](http://www.nytimes.com/1996/06/24/us/in-slow-paced-vermont-the-d
   
 A basic KML file with `--min_curvature=1000`
 --------------------------------------------
-![Vermont min_curvature=1000](http://www2.adamfranco.com/curvature/images/Bristol.c_1000.jpg)
+![Vermont min_curvature=1000](http://www2.adamfranco.com/curvature/images/Bristol.c_1000.jpg?1)
 
   A basic KML file generated with a minimum curvature of 1000 using the
   [vermont.osm](http://download.geofabrik.de/openstreetmap/north-america/us/vermont.osm.bz2) 
