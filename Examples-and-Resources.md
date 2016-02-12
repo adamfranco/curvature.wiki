@@ -3,8 +3,9 @@
 * [Installation](Installation)
 * [Usage](Usage)
 
-Below are links to some example KML files generated with curvature.py. Additional files can
-be found at [adamfranco.com/curvature/](http://www2.adamfranco.com/curvature/).
+Below are links to some example KML files generated with curvature.py.
+
+Prepossessed files for the entire world can be downloaded at [adamfranco.com/curvature/](http://www2.adamfranco.com/curvature/kml/).
 
 A Basic KML file
 ----------------
