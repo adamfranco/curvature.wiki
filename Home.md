@@ -4,6 +4,7 @@
 * [Examples and Resources](/adamfranco/curvature/wiki/Examples-and-Resources)
 * [Installation](/adamfranco/curvature/wiki/Installation)
 * [Usage](/adamfranco/curvature/wiki/Usage)
+* [Output](http://www2.adamfranco.com/curvature/kml/)
 
 curvature.py
 ============
@@ -17,6 +18,7 @@ It works by calculating a synthetic "curvature" parameter for each road segment
 These twisty segments can then be output as KML files that can be viewed in Google Earth
 or viewed in tabular form.
 
+Prepossessed files for the entire world can be downloaded at [adamfranco.com/curvature/](http://www2.adamfranco.com/curvature/kml/).
 
 About the "curvature" parameter:
 --------------------------------
