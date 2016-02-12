@@ -4,7 +4,7 @@
 * [Examples and Resources](/adamfranco/curvature/wiki/Examples-and-Resources)
 * [Installation](/adamfranco/curvature/wiki/Installation)
 * [Usage](/adamfranco/curvature/wiki/Usage)
-* [Output](http://www2.adamfranco.com/curvature/kml/)
+* [World-wide output files](http://www2.adamfranco.com/curvature/kml/)
 
 curvature.py
 ============
