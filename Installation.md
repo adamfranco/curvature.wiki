@@ -7,7 +7,7 @@ This is a Python script, therefore you need a functional Python environment on y
 http://python.org/
 
 curvature.py makes use of the imposm.parser which you can find at
-[dev.omniscale.net/imposm.parser](http://dev.omniscale.net/imposm.parser/)
+[http://imposm.org/docs/imposm.parser/latest/](http://imposm.org/docs/imposm.parser/latest/)
 
 Once your Python environment set up and the imposm.parser module installed, just [download](https://github.com/adamfranco/curvature/archive/master.zip) the
 curvature.py script and run it. There is no installer that you need to run.
