@@ -6,7 +6,7 @@
 * [Usage](/adamfranco/curvature/wiki/Usage)
 * [World-wide Curvature KML overlays](http://www2.adamfranco.com/curvature/kml/)
 
-curvature.py
+Curvature
 ============
 
 Find roads that are the most curved or twisty based on [Open Street Map](http://www.openstreetmap.org/) (OSM) data.
