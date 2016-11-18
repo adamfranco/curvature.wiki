@@ -3,9 +3,11 @@
 * [Installation](Installation)
 * [Usage](Usage)
 
+Project website: [roadcurvature.com](http://roadcurvature.com/)
+
 Below are links to some example KML files generated with Curvature.
 
-Prepossessed files for the entire world can be downloaded at [adamfranco.com/curvature/](http://www2.adamfranco.com/curvature/kml/).
+Prepossessed files for the entire world can be downloaded at [kml.roadcurvature.com/](http://kml.roadcurvature.com/).
 
 
 Pre-Processing the Open Street Map data
@@ -49,7 +51,7 @@ in the 300-600 range tend to be pleasant rather than exciting.
       | bin/curvature-output-kml --min_curvature 300 --max_curvature 20000 \
       > vermont.c_300.kml
 
-[vermont.c_300.kml](http://www2.adamfranco.com/curvature/kml/north_america/us/vermont.c_300.kmz)
+[vermont.c_300.kml](http://kml.roadcurvature.com/north_america/us/vermont.c_300.kmz)
 
 An additional note: Vermont has approximately [8,000 miles of dirt roads and only 6,000 miles
 of paved roads](http://www.nytimes.com/1996/06/24/us/in-slow-paced-vermont-the-dirt-road-reigns.html).
@@ -81,7 +83,7 @@ roads listed will be very curvy.
       | bin/curvature-output-kml --min_curvature 1000 --max_curvature 20000 \
       > vermont.c_1000.kml
 
-[vermont.c_1000.kml](http://www2.adamfranco.com/curvature/kml/north_america/us/vermont.c_1000.kmz)
+[vermont.c_1000.kml](http://kml.roadcurvature.com/kml/north_america/us/vermont.c_1000.kmz)
 
 Curves colorized
 ================
@@ -100,7 +102,7 @@ while yellow, orange, and red segments do.
       | bin/curvature-output-kml-curve-radius \
       > vermont.c_1000.curves.kml
 
-[vermont.c_1000.curves.kml](http://www2.adamfranco.com/curvature/kml/north_america/us/vermont.c_1000.curves.kmz)  
+[vermont.c_1000.curves.kml](http://kml.roadcurvature.com/north_america/us/vermont.c_1000.curves.kmz)  
 
 The full processing chain
 =========================
@@ -112,5 +114,5 @@ All of the commands above, combined into a single script `processing_chains/adam
 Preprocessed KML files
 ======================
 While I encourage everyone to install Curvature and generate maps that fit their own particular needs, I
-provide prepossessed files for the entire world updated about every two weeks that can be downloaded at [adamfranco.com/curvature/](http://www2.adamfranco.com/curvature/kml/).
+provide prepossessed files for the entire world updated about every two weeks that can be downloaded at [kml.roadcurvature.com](http://kml.roadcurvature.com/).
  
